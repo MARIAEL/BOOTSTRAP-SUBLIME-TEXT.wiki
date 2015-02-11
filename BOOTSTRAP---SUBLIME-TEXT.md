@@ -39,5 +39,11 @@ Tendríamos que gestionarlo de este modo en sublime text:
 #PREPARAR ZIP PARA CREAR PLANTILLA DE TRABAJO AUTOMÁTICAMENTE  
 
 
-Crear carpeta nueva en el escritorio (bt.dr. crear carpeta).
+Crear carpeta nueva en el escritorio (bt.dr. crear carpeta).  
+
+Le ponemos de nombre plantilla bs3  
+Vamos a la pág. oficial de Bootstrap (getbootstrap.com) y descargamos el botón de la izquierda.
+
+![](http://grabilla.com/0520b-bdc759ac-3e18-4dce-9281-5b90522ed475.png)
+
 ![](http://grabilla.com/0520b-f83ad5a0-ca54-466f-9292-2b44e1900068.png)
