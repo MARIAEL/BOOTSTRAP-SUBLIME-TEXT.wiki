@@ -34,3 +34,8 @@ Tendríamos que gestionarlo de este modo en sublime text:
 ![](http://grabilla.com/0520a-27c44a9d-e308-4579-b348-cc7a623aa1fd.png)  
 
 ![](http://grabilla.com/0520a-79d1f223-4c63-4bd4-bb07-8fb0e7d2b69f.png)
+
+
+#PREPARAR ZIP PARA CREAR PLANTILLA DE TRABAJO AUTOMÁTICAMENTE  
+
+![](http://grabilla.com/0520b-f83ad5a0-ca54-466f-9292-2b44e1900068.html)
