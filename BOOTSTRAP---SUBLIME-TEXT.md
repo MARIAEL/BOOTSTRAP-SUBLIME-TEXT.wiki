@@ -56,7 +56,10 @@ Sobre él bt.dr seleccionar extraer ficheros e indicar donde lo queremos descomp
 ![](http://grabilla.com/0520b-f83ad5a0-ca54-466f-9292-2b44e1900068.png)
 
 
-#Para buscar menus en internet.  
+#Para buscar opciones en internet.  
+
+Poner en el navegador **w3schools bootstrap carrousel**  
+
 
 ![](http://grabilla.com/0520b-b0734f8d-76b9-4893-837f-c45bd4b14be8.png)
 
