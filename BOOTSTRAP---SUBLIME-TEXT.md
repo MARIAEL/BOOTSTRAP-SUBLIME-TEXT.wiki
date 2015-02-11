@@ -38,4 +38,6 @@ Tendríamos que gestionarlo de este modo en sublime text:
 
 #PREPARAR ZIP PARA CREAR PLANTILLA DE TRABAJO AUTOMÁTICAMENTE  
 
+
+Crear carpeta nueva en el escritorio (bt.dr. crear carpeta).
 ![](http://grabilla.com/0520b-f83ad5a0-ca54-466f-9292-2b44e1900068.png)
