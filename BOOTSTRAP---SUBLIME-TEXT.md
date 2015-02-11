@@ -54,3 +54,8 @@ Sobre él bt.dr seleccionar extraer ficheros e indicar donde lo queremos descomp
 
 
 ![](http://grabilla.com/0520b-f83ad5a0-ca54-466f-9292-2b44e1900068.png)
+
+
+#Para buscar menus en internet.  
+
+![](http://grabilla.com/0520b-a2d53260-7e43-4368-91f9-c90a26c4d14a.png)
