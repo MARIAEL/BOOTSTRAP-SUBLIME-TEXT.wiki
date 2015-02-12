@@ -61,9 +61,11 @@ Sobre él bt.dr seleccionar extraer ficheros e indicar donde lo queremos descomp
 Poner en el navegador **w3schools bootstrap carrousel**  
 
 
-![](http://grabilla.com/0520b-b0734f8d-76b9-4893-837f-c45bd4b14be8.png)
+![](http://grabilla.com/0520b-b0734f8d-76b9-4893-837f-c45bd4b14be8.png)  
 
 Para trasladarlo a sublime text.  
 
 
 ![](http://grabilla.com/0520b-85a5e618-6821-4fe1-b1cb-cc225445893a.png)
+
+#Para hacer loging (registrarse), buscar en el navegador **bootsnipp**  
