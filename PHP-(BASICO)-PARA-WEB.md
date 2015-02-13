@@ -66,3 +66,6 @@ Teclear html TAB y pegarlo tras <head>
 
 Grabar.  
 
+El archivo _footer.php dejarlo así:  
+
+
