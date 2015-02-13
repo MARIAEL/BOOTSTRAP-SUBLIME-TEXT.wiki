@@ -52,7 +52,7 @@ Nos situamos en el archivo index.php y escribimos html y TAB
 
 ![](http://grabilla.com/0520d-328d780e-6e50-4145-9550-368d3edf5b63.png)
 
-Ahora hemos de pegar el código CDN en el archivo _header.php    
+Ahora hemos de pegar el código para acceder a las librerías de Bootstrap desde un CDN en el archivo _header.php    
 
 Para ello hemos de ir a la web **http://getbootstrap.com/getting-started/**
 
@@ -68,4 +68,4 @@ Grabar.
 
 El archivo _footer.php dejarlo así:  
 
-
+![](http://grabilla.com/0520d-fdb3c514-c5cc-41a9-9d10-926baa5e07b5.png)
