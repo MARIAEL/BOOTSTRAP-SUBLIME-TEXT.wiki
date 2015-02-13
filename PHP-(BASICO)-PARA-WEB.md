@@ -92,4 +92,8 @@ Nos aparecerá el código, hay que seleccionarlo todo y pegarlo en el fichero jq
 
 ![](http://grabilla.com/0520d-39e34666-afd1-43dc-9008-0a666c9dc0d4.png)
 
+A continuación vamos al fichero _footer.php y poner:  
+
+
+
 
