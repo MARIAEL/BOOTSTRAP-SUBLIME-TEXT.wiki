@@ -11,4 +11,4 @@ Crear otro que llamamos footer.php, donde incluiremos el código del pie.
 
 Nos situamos en el archivo index.php y escribimos html y TAB  
 
-![](http://grabilla.com/0520d-328d780e-6e50-4145-9550-368d3edf5b63.html)
+![](http://grabilla.com/0520d-328d780e-6e50-4145-9550-368d3edf5b63.png)
