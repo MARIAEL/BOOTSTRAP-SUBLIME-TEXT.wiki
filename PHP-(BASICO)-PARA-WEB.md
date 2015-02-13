@@ -94,6 +94,7 @@ Nos aparecerá el código, hay que seleccionarlo todo y pegarlo en el fichero jq
 
 A continuación vamos al fichero _footer.php y poner:  
 
+![](http://grabilla.com/0520d-88fce9b6-2891-43e4-9893-ef66f7adde8b.png)
 
-
+Ya podemos trabajar.
 
