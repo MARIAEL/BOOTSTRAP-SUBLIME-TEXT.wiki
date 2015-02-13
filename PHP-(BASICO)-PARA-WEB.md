@@ -82,9 +82,14 @@ Para ello iremos a la web de jquery para obtenerlo.
 
 ![](http://grabilla.com/0520d-74678d04-79c9-4304-97b5-f754a88456f5.png)  
 
-Lo descargamos:  
+Hacer clic en botón derecho y abrir enlace en una pestaña nueva 
 
-![](http://grabilla.com/0520d-fe8fa3ec-2236-42c0-baed-29be6f2d22f0.png)
+![](http://grabilla.com/0520d-fe8fa3ec-2236-42c0-baed-29be6f2d22f0.png)  
+
+Nos aparecerá el código, hay que seleccionarlo todo y pegarlo en el fichero jquery.js  
+
+![](http://grabilla.com/0520d-045345a3-c58d-49b9-883f-02f956934c76.png)
+
 
 
 
