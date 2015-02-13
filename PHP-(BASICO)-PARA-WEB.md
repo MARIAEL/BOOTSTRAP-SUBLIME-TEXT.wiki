@@ -68,4 +68,10 @@ Grabar.
 
 El archivo _footer.php dejarlo así:  
 
-![](http://grabilla.com/0520d-fdb3c514-c5cc-41a9-9d10-926baa5e07b5.png)
+![](http://grabilla.com/0520d-fdb3c514-c5cc-41a9-9d10-926baa5e07b5.png)  
+
+Grabar.
+
+El archivo que hemos creado index.php lo dejamos así:  
+
+![](http://grabilla.com/0520d-07a66e2d-def4-4192-b908-e6ed6fda22a5.png)
