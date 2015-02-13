@@ -75,3 +75,10 @@ Grabar.
 El archivo que hemos creado index.php lo dejamos así:  
 
 ![](http://grabilla.com/0520d-07a66e2d-def4-4192-b908-e6ed6fda22a5.png)
+
+Ahora hemos de crear en SBM un fichero llamado jquery.js  
+
+Para ello iremos a la web de jquery para obtenerlo.  
+
+![](http://grabilla.com/0520d-74678d04-79c9-4304-97b5-f754a88456f5.png)
+
