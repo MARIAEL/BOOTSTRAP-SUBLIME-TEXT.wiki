@@ -80,5 +80,11 @@ Ahora hemos de crear en SBM un fichero llamado jquery.js
 
 Para ello iremos a la web de jquery para obtenerlo.  
 
-![](http://grabilla.com/0520d-74678d04-79c9-4304-97b5-f754a88456f5.png)
+![](http://grabilla.com/0520d-74678d04-79c9-4304-97b5-f754a88456f5.png)  
+
+Lo descargamos:  
+
+![](http://grabilla.com/0520d-fe8fa3ec-2236-42c0-baed-29be6f2d22f0.png)
+
+
 
