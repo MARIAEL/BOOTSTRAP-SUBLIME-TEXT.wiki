@@ -6,7 +6,7 @@ lenguajes de programación y formatos documentales de texto utilizados en la act
 Permite escribir todo tipo de documentos de código en formato de texto y es capaz
 de colorear el código, ayudarnos a la escritura, corregir mientras escribimos, usar
 abreviaturas (snippets), ampliar sus posibilidades, personalizar hasta el último
-detalles,… casi cualquier cosa que le podamos pedir a un editor.  
+detalles.    
 
 #Ventajas sobre sus competidores.  
 
@@ -50,6 +50,6 @@ En este caso se trata de un archivo ZIP que se descarga de Internet y se descomp
 deseemos. La ventaja es que la carpeta en la que hemos metido la instalación la
 podemos copiar a otro equipo y el programa funcionará perfectamente, pudiendo copiar la carpeta en un pincho y así llevarnos la instalación siempre con nosotros. Ésta es la más aconsejable.  
 
-**En el caso de Linux ** se puede descargar un archivo tar, pero está disponible como
+**En el caso de Linux** se puede descargar un archivo tar, pero está disponible como
 paquete en la mayoría de repositorios de los sistemas Linux.  
 
