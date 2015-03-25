@@ -9,7 +9,8 @@ Para ello debemos copiar el código del cuadro izquierdo para sublime text 2 o 3
 ![](http://grabilla.com/0520d-ded97eae-0ddf-4b16-b685-6e06f51ff6c2.png)
 
 
-Abrimos el package control (ctrl+shift+p) y empezamos a escribir "pa", nos aparecera varias opciones bajo seleccionamos "Package control: install package".
+Abrimos el package control (ctrl+shift+p) y empezamos a escribir "pa", nos aparecera varias opciones bajo seleccionamos "Package control: install package" (Buscarlo en el menú PREFERENCES).  
+
 
 ![](http://grabilla.com/0520d-ded97eae-0ddf-4b16-b685-6e06f51ff6c2.png)  
 
