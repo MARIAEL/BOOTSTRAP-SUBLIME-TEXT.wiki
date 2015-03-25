@@ -1,6 +1,6 @@
 # BOOTSTRAP  
 
-Bootstrap, es un framework originalmente creado por Twitter, que permite crear interfaces web con CSS y JavaScript, cuya particularidad es la de adaptar la interfaz del sitio web al tamaño del dispositivo en que se visualice. Es decir, el sitio web se adapta automáticamente al tamaño de una PC, una Tablet u otro dispositivo. Esta técnica de diseño y desarrollo se conoce como “responsive design” o diseño adaptativo.  
+Bootstrap, es un framework originalmente creado por Twitter, que permite crear interfaces web con CSS y JavaScript, cuya particularidad es la de adaptar la interfaz del sitio web al tamaño del dispositivo en que se visualice. Es decir, el sitio web se adapta automáticamente al tamaño de un PC, una Tablet u otro dispositivo. Esta técnica de diseño y desarrollo se conoce como “responsive design” o diseño adaptativo.  
 
 ![](http://grabilla.com/05209-5f39747f-fd3f-4705-9449-42ea93bd4f42.png)
 
@@ -68,4 +68,4 @@ Para trasladarlo a sublime text.
 
 ![](http://grabilla.com/0520b-85a5e618-6821-4fe1-b1cb-cc225445893a.png)
 
-#Para hacer loging (registrarse), buscar en el navegador **bootsnipp**  
+#Para hacer login (registrarse), buscar en el navegador **bootsnipp**  
