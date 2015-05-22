@@ -33,7 +33,7 @@ Creamos un nuevo proyecto arrastrando la carpeta del mismo hasta SBT, seguidamen
 
 ![](http://grabilla.com/0520d-ab804826-4936-4c13-a07b-278233718daf.png)
 
-La configuración debe quedar de la siguiente forma:  
+La configuración (archivo **sftp-config.json**) debe quedar de la siguiente forma:  
     "upload_on_save": true,  
     "host": "nuestraip",  
     "user": "username",  
