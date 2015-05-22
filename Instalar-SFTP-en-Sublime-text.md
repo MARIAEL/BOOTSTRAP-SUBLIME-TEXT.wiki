@@ -1,4 +1,4 @@
-#Instalar SFTP en Sublime text
+
 Antes de instalar sftp comprobar que  tenemos instalado el Package control (ctrl+shift+p), sino es así instalarlo desde esta [pagina](https://packagecontrol.io/installation).    
 
    ![](http://grabilla.com/0520d-f519a486-d25b-4703-af85-3eec40fd771f.png)
