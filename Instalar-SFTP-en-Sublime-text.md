@@ -4,12 +4,16 @@ Antes de instalar sftp comprobar que  tenemos instalado el Package control (ctrl
    ![](http://grabilla.com/0520d-f519a486-d25b-4703-af85-3eec40fd771f.png)
   
   
-Para ello debemos copiar el código del cuadro izquierdo para sublime text 2 o 3 dependiendo de nuestra versión en el cuadro inferior de la consola de sublime text (show > console) después pulsar **ENTER**  
+Para ello debemos copiar el código del cuadro izquierdo para sublime text 2 o 3, dependiendo de nuestra versión, en el cuadro inferior de la consola de sublime text (show > console) después pulsar **ENTER**  
+
+Si no tuvieramos installado Sublime Text hay que ir a la página web oficial y descargarlo.  
+
+![](http://grabilla.com/05516-ca9107df-d280-4d51-bfc5-6ffe7f49c55f.png)
 
 ![](http://grabilla.com/0520d-ded97eae-0ddf-4b16-b685-6e06f51ff6c2.png)
 
 
-Reiniciar Sublime Text.  
+Reiniciar Sublime Text 3.  
 
 
 
