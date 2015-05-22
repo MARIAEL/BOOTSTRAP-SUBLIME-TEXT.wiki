@@ -8,16 +8,12 @@ Para ello debemos copiar el código del cuadro izquierdo para sublime text 2 o 3
 
 Si no tuvieramos installado Sublime Text hay que ir a la página web oficial y descargarlo.  
 
-![](http://grabilla.com/05516-ca9107df-d280-4d51-bfc5-6ffe7f49c55f.png)
-
-![](http://grabilla.com/0520d-ded97eae-0ddf-4b16-b685-6e06f51ff6c2.png)
-
+![](http://grabilla.com/05516-3ab6fda1-7ce0-4f1b-bd68-5ce76b6d672a.png)
 
 Reiniciar Sublime Text 3.  
 
 
-
-Abrimos el package control (ctrl+shift+p) y empezamos a escribir "pa", nos aparecera varias opciones bajo seleccionamos "Package control: install package" (Buscarlo en el menú PREFERENCES).  
+Abrimos el package control (ctrl+MAY+p) y empezamos a escribir "pa", nos aparecera varias opciones bajo seleccionamos "Package control: install package" (Buscarlo en el menú PREFERENCES).  
 
 
 ![](http://grabilla.com/0520d-ded97eae-0ddf-4b16-b685-6e06f51ff6c2.png)  
